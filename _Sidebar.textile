@@ -1,2 +1,10 @@
 * "Presentation/management":/NicolasGraph/oui_instagram/wiki/home
-* "Preferences/options":/NicolasGraph/oui_instagram/wiki/Preferences-options
+* "oui_instagram_author":/NicolasGraph/oui_instagram/wiki/oui_instagram_author
+* "oui_instagram_author_info":/NicolasGraph/oui_instagram/wiki/oui_instagram_author_info
+* "oui_instagram_images":/NicolasGraph/oui_instagram/wiki/oui_instagram_images
+* "oui_instagram_image":/NicolasGraph/oui_instagram/wiki/oui_instagram_image
+* "oui_instagram_image_url":/NicolasGraph/oui_instagram/wiki/oui_instagram_image_url
+* "oui_instagram_image_date":/NicolasGraph/oui_instagram/wiki/oui_instagram_image_date
+* "oui_instagram_image_info":/NicolasGraph/oui_instagram/wiki/oui_instagram_image_info
+* "oui_instagram_image_author":/NicolasGraph/oui_instagram/wiki/oui_instagram_image_author
+* "Examples":/NicolasGraph/oui_instagram/wiki/examples
