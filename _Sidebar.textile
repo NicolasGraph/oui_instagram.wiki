@@ -8,4 +8,4 @@
 * "oui_instagram_image_info":/NicolasGraph/oui_instagram/wiki/oui_instagram_image_info
 * "oui_instagram_image_author":/NicolasGraph/oui_instagram/wiki/oui_instagram_image_author
 * "Examples":/NicolasGraph/oui_instagram/wiki/examples
-* "Credits":/NicolasGraph/oui_instagram/wiki/credits
+* "Credits":/NicolasGraph/oui_instagram/wiki/credits-changelog
