@@ -1,7 +1,7 @@
 * "Presentation/management":/NicolasGraph/oui_instagram/wiki/home
 * "Display the author (user)name":/NicolasGraph/oui_instagram/wiki/Display-the-author-(user)name
 * "Display author informations":/NicolasGraph/oui_instagram/wiki/Display-the-author-informations
-* "oui_instagram_images":/NicolasGraph/oui_instagram/wiki/oui_instagram_images
+* "Display a gallery":/NicolasGraph/oui_instagram/wiki/Display-a-gallery
 * "oui_instagram_image":/NicolasGraph/oui_instagram/wiki/oui_instagram_image
 * "oui_instagram_image_url":/NicolasGraph/oui_instagram/wiki/oui_instagram_image_url
 * "oui_instagram_image_date":/NicolasGraph/oui_instagram/wiki/oui_instagram_image_date
