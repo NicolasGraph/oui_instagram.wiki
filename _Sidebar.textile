@@ -1,5 +1,5 @@
 * "Presentation/management":/NicolasGraph/oui_instagram/wiki/home
-* "oui_instagram_author":/NicolasGraph/oui_instagram/wiki/oui_instagram_author
+* "Display the author (user)name":/NicolasGraph/oui_instagram/wiki/Display-the-author-(user)name
 * "oui_instagram_author_info":/NicolasGraph/oui_instagram/wiki/oui_instagram_author_info
 * "oui_instagram_images":/NicolasGraph/oui_instagram/wiki/oui_instagram_images
 * "oui_instagram_image":/NicolasGraph/oui_instagram/wiki/oui_instagram_image
