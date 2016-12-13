@@ -1,11 +1,11 @@
 * "Presentation/management":/NicolasGraph/oui_instagram/wiki/home
-* "Instagram author (user)name":/NicolasGraph/oui_instagram/wiki/Instagram-author-(user)name
-* "Author information":/NicolasGraph/oui_instagram/wiki/Author-information
 * "Recent images gallery":/NicolasGraph/oui_instagram/wiki/Recent-images-gallery
 * "Gallery image":/NicolasGraph/oui_instagram/wiki/Gallery-image
 * "Gallery image url":/NicolasGraph/oui_instagram/wiki/Gallery-image-url
 * "Gallery image date":/NicolasGraph/oui_instagram/wiki/Gallery-image-date
 * "Gallery image information":/NicolasGraph/oui_instagram/wiki/Gallery-image-information
 * "Gallery image author":/NicolasGraph/oui_instagram/wiki/Gallery-image-author
+* "Instagram author (user)name":/NicolasGraph/oui_instagram/wiki/Instagram-author-(user)name
+* "Author information":/NicolasGraph/oui_instagram/wiki/Author-information
 * "Examples":/NicolasGraph/oui_instagram/wiki/examples
 * "Credits/Changelog":/NicolasGraph/oui_instagram/wiki/credits-changelog
